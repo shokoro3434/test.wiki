@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+> 
  <script charset="utf-8" type="text/javascript">
 amzn_assoc_ad_type = "responsive_search_widget";
 amzn_assoc_tracking_id = "shokoro-22";
